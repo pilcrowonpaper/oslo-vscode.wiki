@@ -16,6 +16,9 @@ Anyway, I've decided to continue developing the website and here are some of the
 ## 4. Save your themes!
  Log-in using your google account to save your themes.
 
+5. New page design!
+ With a lot of upcoming features, there will be a new UI to keep the website clutter free.
+
 ***
 
 These are only planned and I don't know when they're coming out, but these are within my skill level so please be patient!
